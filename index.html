@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="header row align-items-center p-2 px-5">
+        <div class="wlogo col-1">
+            <img class="logo" src="Assets/Icons/Logo.svg" alt="" />
+        </div>
+        <div class="nav col-5 align-items-center">
+            <ul class="d-flex list-unstyled gap-5 fs-6 m-0 nav-ul">
+                <span class="d-flex align-items-center gap-2">
+                    <li>Build</li><i class="fa-solid fa-caret-down"></i>
+                </span>
+                <span class="d-flex align-items-center gap-2">
+                    <li>Run</li><i class="fa-solid fa-caret-down"></i>
+                </span>
+                <li>Solution</li>
+                <li>Pricing</li>
+                <span class="d-flex align-items-center gap-2">
+                    <li>Docs</li><i class="fa-solid fa-caret-down"></i>
+                </span>
+                <span class="d-flex align-items-center gap-2">
+                    <li>Commmunity</li><i class="fa-solid fa-caret-down"></i>
+                </span>
+                <li>Support</li>
+            </ul>
+        </div>
+        <div class="input col d-flex gap-4 align-items-center">
+            <div class="search-bar d-flex p-2">
+                <img src="Assets/Icons/search.svg" alt="" />
+                <input type="text" id="search" placeholder="Search" />
+            </div>
+            <img src="Assets/Icons/theme.png" class="theme" alt="" />
+            <div class="dropdown d-inline-flex align-items-center px-2 py-1 rounded">
+                <img src="Assets/Icons/globe.jpg" class="globe me-1" alt="" />
+                <select class="form-select form-select-sm border-0 shadow-none bg-transparent fw-bold">
+                    <option value="en">English</option>
+                    <option value="es">Español</option>
+                    <option value="pt-BR">Português (Brasil)</option>
+                    <option value="fr">Français</option>
+                    <option value="de">Deutsch</option>
+                    <option value="ja">日本語</option>
+                </select>
+            </div>
+            <ul class="list-unstyled clr d-flex align-items-center gap-2 m-0">
+                <li class="last-li py-2 rounded-2 px-2">Blog</li>
+                <li class="last-li py-2 rounded-2 px-1">Studio</li>
+                <li class="last-li py-2 rounded-2 px-1">Go to console</li>
+            </ul>
+            <i class="fa-solid fa-ellipsis-vertical py-2 px-3"
+                style="color: #858484; border: 1px solid; border-radius: 100%"></i>
+            <img src="Assets/Icons/profile.png" class="profile" alt="" />
+        </div>
+    </div>
+    <div class="hero">
+        <div class="d-flex h-50 flex-column justify-content-center align-items-center">
+            <div class="banner d-flex align-items-center p-4  flex-wrap">
+                <div class="lg">
+                    <img src="Assets/Images/ban-lg.svg" class="ban-lg" alt="" />
+                </div>
+                <div class="text">
+                    <h1 class="fs-3">
+                        Get direct access to Gemini 3 Pro preview with <br />
+                        Firebase AI Logic
+                    </h1>
+                    <h1 class="fs-6 lth">
+                        Gemini 3, our most intelligent model that helps you bring any idea to life, is now available for
+                        <br />
+                        mobile and web developers to use through Firebase AI Logic client SDKs!
+                    </h1>
+                </div>
+                <button class="more p-2 px-3 fw-bold fs-5 border-0">Learn more</button>
+            </div>
+            <div class="big-head">
+                Make your app
+                <img class="ani-lg" src="Assets/Icons/Fire base.gif" alt="" />the best it can be
+            </div>
+            <div class="big-head up-at">with Firebase and generative AI</div>
+            <div class="mt-5 clwhite text-center fs-1">
+                Prototype, build & run modern, AI-powered experiences <br />
+                users love with Firebase, a platform designed to
+                support <br /> you throughout your app development lifecycle.
+            </div>
+            <div class="fs-1 text-center my-5 clwhite">
+                Backed by Google and trusted by millions of businesses <br />
+                around the world.
+            </div>
+            <div class="d-flex align-items-center gap-4 ">
+                <button class="px-2 p-1 clwhite fs-5 fw-bold gtStarted">Get started in console</button>
+                <a href="#" class="try fs-4">Try Firebase Studio</a>
+            </div>
+            <div class="d-flex gap-3">
+
+
+                <div class="my-5">
+                    <div class="fs-2 clwhite">BUILD</div>
+                    <div class="fs-2 clwhite fw-bold lh-1 my-3">Get to market quickly and <br> securely with products
+                        that
+                        can
+                        <br> scale globally
+                    </div>
+                    <div class="fs-3 clwhite">Build AI-powered experiences into your apps and <br> accelerate app
+                        development with
+                        managed infrastructure, <br> powered by Google Cloud, so you can focus on what <br> matters
+                        most.
+                    </div>
+                    <div class="d-flex  gap-3 align-items-center martop justify-content-between clwhite">
+                        <div class="d-flex align-items-center  gap-4 "><img class="host" src="Assets/Icons/Host.svg"
+                                alt="">App Hosting </div> <i class="fa-solid fa-arrow-right lnt-changer"></i>
+                    </div>
+                    <hr>
+                    <div class="d-flex  gap-3 align-items-center justify-content-between clwhite">
+                        <div class="d-flex align-items-center  gap-4 "><img class="host"
+                                src="Assets/Icons/build_data_connect.svg" alt="">Data connect </div> <i
+                            class="fa-solid fa-arrow-right lnt-changer"></i>
+                    </div>
+                    <hr>
+                    <div class="d-flex  gap-3 align-items-center justify-content-between clwhite">
+                        <div class="d-flex align-items-center  gap-4 "><img class="host"
+                                src="Assets/Icons/firebase-ai-logic.svg" alt="">Firebase AI Logic clients SDKs </div> <i
+                            class="fa-solid fa-arrow-right lnt-changer"></i>
+                    </div>
+                    <button class="px-2 p-1 clwhite fs-5 fw-bold my-5 gtStarted">View all build products</button>
+                </div>
+                <hr class="clwhite vertical">
+                <div class="my-5">
+                    <div class="fs-2 clwhite">RUN</div>
+                    <div class="fs-2 clwhite fw-bold lh-1 my-3">Run your app with confidence <br> and deliver the best
+                        experience
+                        <br> for your users
+                    </div>
+                    <div class="fs-3 clwhite">Launch, monitor, and iterate with AI-assistive tools that<br> help you
+                        optimize your app's quality and experience.
+                    </div>
+                    <div class="d-flex gap-3 ml-5 align-items-center justify-content-between  martop martop2 clwhite">
+                        <div class="d-flex align-items-center gap-4"><img class="host"
+                                src="Assets/Icons/run_app_distribution.svg" alt="">App Distribution</div> <i
+                            class="fa-solid fa-arrow-right lnt-changer"></i>
+                    </div>
+
+
+                    <hr>
+                    <div class="d-flex gap-3 ml-5 align-items-center justify-content-between  clwhite">
+                        <div class="d-flex align-items-center gap-4"><img class="host"
+                                src="Assets/Icons/run_crashlytics.svg" alt="">Crashlytics</div> <i
+                            class="fa-solid fa-arrow-right lnt-changer"></i>
+                    </div>
+
+
+
+                    <hr>
+                    <div class="d-flex gap-3 ml-5  align-items-center  clwhite justify-content-between">
+                        <div class="d-flex align-items-center gap-4"><img class="host"
+                                src="Assets/Icons/run_crashlytics.svg" alt="">Crashlytics</div> <i
+                            class="fa-solid fa-arrow-right lnt-changer"></i>
+                    </div>
+
+
+
+
+                    <button class="px-2 p-1 clwhite fs-5 my-5 fw-bold gtStarted">View all Run products</button>
+                </div>
+
+
+            </div>
+
+        </div>
+    </div>
+
+    <div class="sec-b">
+        <div class="d-flex glow-cont gap-5 justify-content-center">
+            <div class="glow-cards">
+                <div class="glow-card">
+                    <div class="img-wraper rounded-circle p-3"><img class="glow-img"
+                            src="Assets/Icons/firebase_studio.png" alt=""></div>
+                    <div class="fs-3 m-3 mt-2">Firebase <br> Studio</div>
+                </div>
+                <div class="glow-card">
+                    <div class="img-wraper rounded-circle p-3"><img class="glow-img"
+                            src="Assets/Icons/firebase-ai-logic.svg" alt=""></div>
+                    <div class="fs-3  mt-2">Firebase AI <br> Logic</div>
+                </div>
+                <div class="glow-card">
+                    <div class="img-wraper rounded-circle p-3"><img class="glow-img" src="Assets/Icons/genkit.svg"
+                            alt=""></div>
+                    <div class="fs-3 mx-4 mt-2">Genkit</div>
+                </div>
+            </div>
+            <div class="glow-desc">
+                <div class="fs-4">GENERATIVE AI</div>
+                <div class="fs-2 fw-bold">Easily integrate Firebase <br> with Gemini and the <br> latest AI
+                    technology from <br>
+                    Google</div>
+                <button class="px-2 p-1 clwhite fs-5 my-3 fw-bold gtStarted whitegt">View generative ai options</button>
+
+            </div>
+        </div>
+        <div class="d-flex flex-column justify-content-center align-items-center mt-5 mb-5">
+            <div class="fs-3 m-auto w-10">More Google and third-party integrations</div>
+            <div class="fs-1 fw-bold">Easily integrate Firebase with your team's favorite tools.</div>
+            <div class="d-flex gap-5 mt-5">
+                <div class="inter-wraper"><img class="inter " src="Assets/Icons/integration1.png" alt="">
+                    <div class="fs-5 inter text-center text-secondary fw-lighter">Flutter</div>
+                </div>
+                <div class="inter-wraper"><img class="inter " src="Assets/Icons/integration2.svg" alt="">
+                    <div class="fs-5 inter text-center text-secondary fw-lighter">Google Ads</div>
+                </div>
+                <div class="inter-wraper"><img class="inter " src="Assets/Icons/integration3.svg" alt="">
+                    <div class="fs-5 inter text-center text-secondary fw-lighter">Admob</div>
+                </div>
+                <div class="inter-wraper"><img class="inter " src="Assets/Icons/integration4.svg" alt="">
+                    <div class="fs-5 inter text-center text-secondary fw-lighter">Google <br> Marketing <br> Platform
+                    </div>
+                </div>
+                <div class="inter-wraper"><img class="inter " src="Assets/Icons/integration5.png" alt="">
+                    <div class="fs-5 inter text-center text-secondary fw-lighter">Google <br> Play</div>
+                </div>
+                <div class="inter-wraper"><img class="inter " src="Assets/Icons/integration6.svg" alt="">
+                    <div class="fs-5 inter text-center text-secondary fw-lighter">data studio</div>
+                </div>
+                <div class="inter-wraper"><img class="inter " src="Assets/Icons/integration7.svg" alt="">
+                    <div class="fs-5 inter text-center text-secondary fw-lighter">bigQuery</div>
+                </div>
+                <div class="inter-wraper"><img class="inter " src="Assets/Icons/integration8.png" alt="">
+                    <div class="fs-5 inter text-center text-secondary fw-lighter">slack</div>
+                </div>
+                <div class="inter-wraper"><img class="inter " src="Assets/Icons/integration9.svg" alt="">
+                    <div class="fs-5 inter text-center text-secondary fw-lighter">jira</div>
+                </div>
+                <div class="inter-wraper"><img class="inter " src="Assets/Icons/integration10.png" alt="">
+                    <div class="fs-5 inter text-center text-secondary fw-lighter">android <br> studio</div>
+                </div>
+
+            </div>
+        </div>
+        <div class="d-flex glow-cont gap-5 justify-content-center">
+            <div class="glow-desc">
+                <div class="fs-4">Extensions</div>
+                <div class="fs-2 fw-bold">Install pre-packaged, <br> open source bundles of <br> code to automate <br>
+                    common development <br> tasks</div>
+                <button class="px-2 p-1 clwhite fs-5 my-3 fw-bold gtStarted whitegt">Explore Extensions</button>
+
+            </div>
+            <div class="glow-cards">
+                <div class="glow-card">
+                    <div class="img-wraper rounded-circle p-3"><img class="glow-img"
+                            src="Assets/Icons/bigquery-export.svg" alt=""></div>
+                    <div class="fs-4 m-3 mt-4">Stream to <br>BigQuery</div>
+                </div>
+                <div class="glow-card">
+                    <div class="img-wraper rounded-circle p-3"><img class="glow-img"
+                            src="Assets/Icons/firebase-ai-logic.svg" alt=""></div>
+                    <div class="fs-4  mt-4">Search with <br> Algolia</div>
+                </div>
+                <div class="glow-card">
+                    <div class="img-wraper rounded-circle p-3"><img class="glow-img" src="Assets/Icons/genkit.svg"
+                            alt=""></div>
+                    <div class="fs-4 mx-4 mt-2">Run <br> Pyament <br> with Stripe</div>
+                </div>
+            </div>
+
+        </div>
+        <div class="d-flex flex-column justify-content-center align-items-center mt-5 mb-5">
+            <div class="fw-bold fs-1">Easy to integrate on iOS, Android, and the Web</div>
+            <div class="text-secondary fs-5">Firebase provides cross-platform app development SDKs, to help you build
+                and run apps <br> for Apple platforms, Android, the Web, Flutter, Unity, and C++.</div>
+            <button class="px-2 p-1 clwhite fs-5 my-5 fw-bold gtStarted whitegt">View developers docs</button>
+        </div>
+        <div class="my-5">
+            <div class="black-box m-auto d-flex gap-5 align-items-center">
+                <div class="bl-left">
+                    <ul class="list-unstyled clwhite fs-5 gap-3 d-flex flex-column">
+                        <div class="d-flex justify-content-between arw clchanger">
+
+                            <li class="clchanger">Authenticate a new User</li>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+                        <hr>
+                        <div class="d-flex justify-content-between arw clchanger">
+
+                            <li class="clchanger">Read / write in realtime</li>
+                            <i class="fa-solid fa-arrow-right "></i>
+                        </div>
+                        <hr>
+                        <div class="d-flex justify-content-between arw clchanger">
+
+                            <li class="clchanger">Subscribe a user to notification topic</li>
+                            <i class="fa-solid fa-arrow-right "></i>
+                        </div>
+                        <hr>
+                        <div class="d-flex justify-content-between arw clchanger">
+
+                            <li class="clchanger">Log a custom Analytics event</li>
+                            <i class="fa-solid fa-arrow-right "></i>
+                        </div>
+                        <hr>
+                        <div class="d-flex justify-content-between arw clchanger">
+
+                            <li class="clchanger">Save an image to Cloud Storage</li>
+                            <i class="fa-solid fa-arrow-right "></i>
+                        </div>
+                    </ul>
+                </div>
+                <div class="bl-right">
+                    <div class="btn-holder">
+
+                        <input class="hidden" type="radio" name="btn-group" value="Swift" id="Swift" checked>
+                        <label class="btn-label" for="Swift">Swift</label>
+                        <input class="hidden" type="radio" name="btn-group" value="Kotlin" id="Kotlin">
+                        <label class="btn-label" for="Kotlin">Kotlin</label>
+                        <input class="hidden" type="radio" name="btn-group" value="JavaScript" id="JavaScript">
+                        <label class="btn-label" for="JavaScript">JavaScript</label>
+                        <input class="hidden" type="radio" name="btn-group" value="Dart" id="Dart">
+                        <label class="btn-label" for="Dart">Dart</label>
+                        <input class="hidden" type="radio" name="btn-group" value="Unity" id="Unity">
+                        <label class="btn-label" for="Unity">Unity</label>
+                        <input class="hidden" type="radio" name="btn-group" value="C++" id="C++">
+                        <label class="btn-label" for="C++">C++</label>
+                        <div class="cde-box my-3">
+                            <pre class=""
+                                is-upgraded=""><span class="typ">Auth</span><span class="pun">.</span><span class="pln">auth</span><span class="pun">().</span><span class="pln">addStateDidChangeListener </span><span class="pun">{</span><span class="pln"> </span><span class="pun">(</span><span class="pln">auth</span><span class="pun">,</span><span class="pln"> user</span><span class="pun">)</span><span class="pln"> </span><span class="kwd">in</span><span class="pln"><br>&nbsp; </span><span class="kwd">if</span><span class="pln"> let user </span><span class="pun">=</span><span class="pln"> user </span><span class="pun">{</span><span class="pln"><br>&nbsp; &nbsp; let email </span><span class="pun">=</span><span class="pln"> user</span><span class="pun">.</span><span class="pln">email<br>&nbsp; &nbsp; </span><span class="com">// ...</span><span class="pln"><br>&nbsp; </span><span class="pun">}</span><span class="pln"><br></span><span class="pun">}</span><span class="pln"><br></span><span class="typ">Auth</span><span class="pun">.</span><span class="pln">auth</span><span class="pun">().</span><span class="pln">signIn</span><span class="pun">(</span><span class="pln">withEmail</span><span class="pun">:</span><span class="pln"> userEmail</span><span class="pun">,</span><span class="pln"> password</span><span class="pun">:</span><span class="pln"> password</span><span class="pun">)</span><span class="pln"> </span><span class="pun">{</span><span class="pln"> </span><span class="pun">(</span><span class="pln">user</span><span class="pun">,</span><span class="pln"> error</span><span class="pun">)</span><span class="pln"> </span><span class="kwd">in</span><span class="pln"><br>&nbsp; </span><span class="kwd">if</span><span class="pln"> let user </span><span class="pun">=</span><span class="pln"> user </span><span class="pun">{</span><span class="pln"><br>&nbsp; &nbsp; </span><span class="com">// ...</span><span class="pln"><br>&nbsp; </span><span class="pun">}</span><span class="pln"><br></span><span class="pun">}</span><span class="pln"><br></span></pre>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="d-flex flex-column justify-content-center align-items-center mt-5 mb-5">
+            <div class="fs-5">NEW AND EVENTS</div>
+            <div class="fw-bold fs-1">Keep up to date on everything Firebase</div>
+            <button class="px-2 p-1 clwhite fs-5 my-5 fw-bold gtStarted whitegt">View all news</button>
+        </div>
+        <div class="d-flex justify-content-center  gap-5 mb-5">
+            <div class="column-1 d-flex flex-column gap-3 ">
+                <img src="Assets/Images/secure.png" class="secure" alt="">
+                <div class="wrp2">
+
+                    <div class="fs-4 fw-medium mt-3">Securing a retail AI endpoint from <br> abuse for virtual try on
+                    </div>
+                    <div class="fs-6 fw-light mt-3">Securing a retail AI endpoint from <br> abuse for virtual try on
+                    </div>
+                    <div class="d-flex align-items-center fs-5 my-4 gap-2 coh1">Read more<i
+                            class="fa-sharp fa-solid fa-arrow-right cohig"></i> </div>
+                </div>
+
+            </div>
+            <div class="column-2 d-flex flex-column gap-3 justify-content-center">
+                <img src="Assets/Images/genkit-ai.png" class="secure" alt="">
+                <div class="wrp2 my-5">
+                    <div class="blue">Medium</div>
+
+                    <div class="fs-4 fw-medium mt-3">Beyond the Spinner: Building <br> Responsive AI Apps with Genkit
+                        <br> Streaming
+                    </div>
+                    <div class="fs-6 fw-light mt-3">In the new age of AI, streaming structured <br> data has suddenly
+                        become useful and <br> mainstream. The main reason is that LLMs <br> can be slow, and a good
+                        user experience
+                    </div>
+                    <div class="d-flex align-items-center fs-5 my-4 gap-2 coh1">Read more<i
+                            class="fa-sharp fa-solid fa-arrow-right cohig"></i> </div>
+                </div>
+
+            </div>
+            <div class="column-3 d-flex flex-column gap-3">
+                <img src="Assets/Images/ceo.jpg" class="secure" alt="">
+                <div class="wrp2 my-5">
+                    <div class="red">Youtube</div>
+
+                    <div class="fs-4 fw-medium mt-3">Firebase Extension for Gemini <br> CLI
+                    </div>
+                    <div class="fs-6 fw-light mt-3">The Firebase Extension for Gemini CLI <br> brings AI capabilities
+                        directly into your <br> development environment!🚀 This video <br> walks you through practical
+                        examples of
+                    </div>
+                    <div class="d-flex align-items-center fs-5 my-4 gap-2 coh1">View video<i
+                            class="fa-sharp fa-solid fa-arrow-right cohig"></i> </div>
+                </div>
+
+            </div>
+
+        </div>
+        <div class="d-flex flex-column justify-content-center align-items-center mt-5 mb-5">
+            <div class="fw-bold fs-1">Trusted by the largest apps and games</div>
+            <div class="text-secondary fs-5 text-center my-5">Development teams around the world—including NPR,
+                Halfbrick,
+                Duolingo, and Venmo—use Firebase to build and ship <br> their modern apps.</div>
+
+        </div>
+        <div class="d-flex justify-content-center gap-5 my-5">
+            <img src="Assets/Images/nytimes_1x.png" alt="" class="gm">
+            <img src="Assets/Images/npr-one_1x.png" alt="" class="gm">
+            <img src="Assets/Images/halfbrick_1x.png" alt="" class="gm">
+            <img src="Assets/Images/duolingo_1x.png" alt="" class="gm">
+        </div>
+        <div class="d-flex justify-content-center gap-5 my-5">
+            <img src="Assets/Images/alibaba_home_1x.png" alt="" class="gm">
+            <img src="Assets/Images/lyft_1x.png" alt="" class="gm">
+            <img src="Assets/Images/venmo_1x.png" alt="" class="gm">
+            <img src="Assets/Images/the-economist_1x.png" alt="" class="gm">
+        </div>
+        <div class="d-flex justify-content-center gap-5 my-5">
+            <img src="Assets/Images/trivago_1x.png" alt="" class="gm">
+            <img src="Assets/Images/ctrip_1x.png" alt="" class="gm">
+            <img src="Assets/Images/wattpad_1x.png" alt="" class="gm">
+            <img src="Assets/Images/gameloft_1x.png" alt="" class="gm">
+        </div>
+        <div class="containeer">
+            <div class="d-flex p-5 boxy justify-content-center">
+                <div class="lfft">
+                    <div class="fs-4 clwhite">Common use cases</div>
+                    <div class="fs-4 my-3 clwhite">Use Firebase products together to solve complex app <br> development
+                        challenges and optimize your app <br> experience. Learn how to personalize your onboarding <br>
+                        flow, grow user engagement, or add new functionality <br> with Firebase.</div>
+                    <button class="px-1 clwhite fs-5 fw-bold gtStarted">View solution</button>
+                </div>
+                <div class="rgght">
+                    <img src="Assets/Images/solutions_1x.png" class="solution" alt="">
+                </div>
+            </div>
+            <div class="d-flex align-items-center flex-column gap-4 py-5">
+                <img src="Assets/Images/bigFire.png" class="bg-fr" alt="">
+                <div class="text-secondary text-center fs-4">Integrating it into your app is easy.</div>
+                <button class="px-1 clwhite fs-5 fw-bold gtStarted">Get started</button>
+            </div>
+        </div>
+        <footer>
+            <div class="ft-1 d-flex justify-content-center pt-5">
+                <div class="fs-1 fw-bold">All Firebase Products</div>
+                <div class="fs-2 d-flex gap-4 mx-4">
+                    <ul class="list-unstyled ">
+                        <div class="fs-2">BUILD</div>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">App Check</a></li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">App Hosting</a></li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">Authentication</a></li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">Cloud Functions</a></li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">Cloud Storage</a></li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">Data Connect</a></li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">Extension</a></li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">Genrative AI</a></li>
+                    </ul>
+                    <ul class="list-unstyled mt-5">
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">Firestore </a></li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">Firebase ML</a></li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">Genkit</a></li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">Hosting </a></li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">Phone number verification</a>
+                        </li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">Realtime Database</a></li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">Firebase AI logic clients
+                                SDKs</a></li>
+                    </ul>
+                </div>
+                <div class="fs-2 d-flex gap-4 ">
+                    <ul class="list-unstyled ">
+                        <div class="fs-2">RUN</div>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">A/B Testing</a></li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">App Distribution</a></li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">Cloud Messaging</a></li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">Crashlytics</a></li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">Google Analytics</a></li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">In App Messaging</a></li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">Perfomance Monitoring</a></li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">Genrative AI</a></li>
+                    </ul>
+                    <ul class="list-unstyled mt-5">
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">Remote config </a></li>
+                        <li><a class="text-decoration-none my-3 fs-6 clblack" href="#">Test Lab</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="clblack">
+            <div class="d-flex justify-content-between w-75">
+                <ul class="list-unstyled my-4 pb-4">
+                    <div class="m-3 fs-5">Learn</div>
+                    <li class="m-3">Developer guides</li>
+                    <li class="m-3">SDKs & API refrences</li>
+                    <li class="m-3">Samples</li>
+                    <li class="m-3">Libraries</li>
+                    <li class="m-3">GitHub</li>
+                </ul>
+                <ul class="list-unstyled my-4 pb-4">
+                    <div class="m-3 fs-5">Stay connected</div>
+                    <li class="m-3">Check Out the blog </li>
+                    <li class="m-3">Find us on reddit</li>
+                    <li class="m-3">Follow on X</li>
+                    <li class="m-3">Subscribe on Youtube</li>
+                    <li class="m-3">Attend an event</li>
+                </ul>
+                <ul class="list-unstyled my-4 pb-4">
+                    <div class="m-3 fs-5">Support</div>
+                    <li class="my-4">Contact support</li>
+                    <li class="my-4">Stack overflow</li>
+                    <li class="m-3">Stack Community</li>
+                    <li class="m-3">Google group</li>
+                    <li class="m-3">Release Notes</li>
+                    <li class="m-3">Brand guidlines</li>
+                    <li class="m-3">FAQs</li>
+                </ul>
+            </div>
+            <hr class="clblack">
+            <div class="d-flex my-4 gap-5 align-items-center">
+                <img src="Assets/Images/gg-dv.svg" class="gdv" alt="">
+                <ul class="d-flex list-unstyled gap-5 align-items-end m-0 ">
+                    <li>Android</li>
+                    <li>Chrome</li>
+                    <li>Firebase</li>
+                    <li>Google Cloud Platform</li>
+                    <li>All products</li>
+                </ul>
+            </div>
+            <hr class="clblack">
+            <div class="my-4 d-flex justify-content-between align-items-center m-3">
+                <div class="fs-6"><a href="#" class="text-decoration-none clblack">Terms</a> | <a href="#"
+                        class="text-decoration-none clblack">Privacy</a></div>
+                <div class="dropdown d-inline-flex align-items-center px-2 py-1 rounded">
+                    <img src="Assets/Icons/globe.jpg" class="globe me-1" alt="" />
+                    <select class="form-select form-select-sm border-0 shadow-none bg-transparent fw-bold">
+                        <option value="en">English</option>
+                        <option value="es">Español</option>
+                        <option value="pt-BR">Português (Brasil)</option>
+                        <option value="fr">Français</option>
+                        <option value="de">Deutsch</option>
+                        <option value="ja">日本語</option>
+                    </select>
+                </div>
+            </div>
+        </footer>
+
+</body>
+
+</html>
